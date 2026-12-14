@@ -214,6 +214,60 @@ footer {
 }
 
 /* 響應式設計：手機版（寬度 < 600px） */
+/* 專案作品集卡片式布局 */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(2, 132, 199, 0.12);
+  border-color: #38bdf8;
+}
+
+.project-tag {
+  align-self: flex-start;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+}
+
+.project-card h3 {
+  font-size: 1.15rem;
+  color: #0f172a;
+  margin-bottom: 0.75rem;
+}
+
+.project-desc {
+  color: #475569;
+  font-size: 0.92rem;
+  margin-bottom: 1rem;
+  flex-grow: 1;
+}
+
+.project-role {
+  color: #334155;
+  font-size: 0.88rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed #cbd5e1;
+}
 @media (max-width: 600px) {
   .navbar {
     flex-direction: column;
