@@ -1,3 +1,160 @@
+/* 平滑捲動與基礎設定 */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f4f7f6;
+}
+
+/* 導覽列 */
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #1e293b;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.nav-brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* 主要容器與區塊 */
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+.section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  scroll-margin-top: 80px;
+}
+
+.section h2 {
+  font-size: 1.5rem;
+  color: #0f172a;
+  margin-bottom: 1.25rem;
+  border-left: 4px solid #0284c7;
+  padding-left: 0.75rem;
+}
+
+/* 個人資訊區塊 */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background-color: #e0f2fe;
+  border: 4px solid #0284c7;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.05);
+}
+
+.profile-info h1 {
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.subtitle {
+  color: #0284c7;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.bio {
+  color: #475569;
+  margin-bottom: 1.25rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #0284c7;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #0369a1;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #0284c7;
+  border: 1px solid #0284c7;
+}
+
+.btn-outline:hover {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+/* 基礎技能列表 */
+.skills-basic ul {
+  padding-left: 1.5rem;
+}
+
+.skills-basic li {
+  margin-bottom: 0.5rem;
+}
+
 /* 經歷時間軸樣式 */
 .timeline {
   position: relative;
@@ -47,4 +204,33 @@
 .timeline-item p {
   color: #475569;
   font-size: 0.95rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* 響應式設計：手機版（寬度 < 600px） */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+
+  .profile-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-links {
+    justify-content: center;
+  }
 }
