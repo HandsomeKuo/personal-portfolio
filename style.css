@@ -268,6 +268,44 @@ footer {
   padding-top: 0.75rem;
   border-top: 1px dashed #cbd5e1;
 }
+/* 版本 B：技能標籤雲樣式 */
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.skill-tag {
+  display: inline-block;
+  background-color: #f0f9ff;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.skill-tag:hover {
+  background-color: #0284c7;
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.tag-lg {
+  font-size: 1.05rem;
+  padding: 0.5rem 1.15rem;
+}
+
+.tag-md {
+  font-size: 0.92rem;
+  padding: 0.4rem 0.95rem;
+}
+
+.tag-sm {
+  font-size: 0.82rem;
+  padding: 0.3rem 0.8rem;
+}
 @media (max-width: 600px) {
   .navbar {
     flex-direction: column;
