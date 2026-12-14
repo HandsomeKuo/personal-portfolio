@@ -268,6 +268,37 @@ footer {
   padding-top: 0.75rem;
   border-top: 1px dashed #cbd5e1;
 }
+
+/* 版本 A：技能進度條樣式 */
+.skills-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.skill-bar-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1e293b;
+  margin-bottom: 0.4rem;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background-color: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0284c7, #38bdf8);
+  border-radius: 999px;
+  transition: width 0.6s ease;
+}
 @media (max-width: 600px) {
   .navbar {
     flex-direction: column;
